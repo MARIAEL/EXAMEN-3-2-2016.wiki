@@ -81,5 +81,17 @@ Estos programas están desarrollados para que cualquier usuario pueda administra
 
 #SUBLIME TEXT  
 
-Sublime Text es un editor de textos y de código fuente siendo una de las características más interesantes su flexibilidad para realizar tareas comunes de una forma sencilla y rápida.  
-Permite realizar ediciones múltiples, auto-cerrado de etiquetas, combinaciones de teclado y otras muchas utilidades que lo hacen muy versátil y fácil de utilizar.
+Sublime Text es un editor de textos y de código fuente, siendo una de las características más interesantes su flexibilidad para realizar tareas comunes de una forma sencilla y rápida.  
+Permite realizar ediciones múltiples, auto-cerrado de etiquetas, combinaciones de teclado y otras muchas utilidades que lo hacen muy versátil y fácil de utilizar.  
+
+Este es el aspecto gráfico que presenta:  
+
+![](http://grabilla.com/06203-62fe5d91-f9bf-49a5-9f81-648f23c8698b.png)  
+
+Otros editores de textos son: Atom, Vim, Brackets, Notepad++ .  
+
+#Terminal, usos, tipos  
+
+
+
+
