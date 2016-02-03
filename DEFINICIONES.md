@@ -56,4 +56,13 @@ Podemos incluir Javascript de las siguientes formas:
 
 - Incluir JavaScript en los elementos HTML  
 
-![](http://grabilla.com/06203-30b2ae89-fb60-4bfb-b75f-ef185d937b07.png)
+![](http://grabilla.com/06203-30b2ae89-fb60-4bfb-b75f-ef185d937b07.png)  
+
+
+#Diferencia entre cliente servidor  
+
+Lo que llamamos arquitectura **cliente-servidor** es un modelo de aplicación distribuida en el que las tareas se reparten entre los proveedores de recursos o servicios(servidores) y los demandantes(clientes).  
+Un cliente realiza peticiones a un servidor y éste le da respuesta.  
+Esta idea también se puede aplicar a programas que se ejecutan sobre un mismo ordenador, aunque es más ventajoso en un sistema operativo multiusuario distribuido a través de una red.  
+
+![](http://grabilla.com/06203-8eb96b24-1f67-4b46-9eb6-9060f4125dc5.png)
