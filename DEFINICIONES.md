@@ -134,3 +134,9 @@ En el desarrollo de software, un framework o infraestructura digital, es una est
 
 Representa una arquitectura de software que modela las relaciones generales de las entidades del dominio, y provee una estructura y una especial metodología de trabajo, la cual extiende o utiliza las aplicaciones del dominio.2  
 
+#Bitnami  
+
+Es una aplicación que es un instalador de aplicaciones web gratuito.  
+Este instalador tiene un apartado dedicado a estos tipos de blog, los de WordPress en lo que nos instala las aplicaciones: Apache HTTP Server (servidor web), MySQL (aplicación de bases de datos) y PHP (tipo de lenguaje de programación).  
+Para la utilización de estas aplicaciones hay que tener unos conocimientos previos para usarlos y que probablemente explique más adelante.  
+ En caso de saber utilizar el bitnami, hablando dentro de su uso en WordPress, nos permitirá una mayor, y con diferencia, configuración de nuestro blog en WordPress. También bitnami se puede utilizar en otras webs (bastantes) solo hay que entrar en su página web para verlo, solo decir que veréis algo llamado stacks que en realidad son “paquetes” creados para la web en la que queramos instalar bitnami.  
