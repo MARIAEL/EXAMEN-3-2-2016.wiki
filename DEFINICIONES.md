@@ -63,6 +63,10 @@ Podemos incluir Javascript de las siguientes formas:
 
 Lo que llamamos arquitectura **cliente-servidor** es un modelo de aplicación distribuida en el que las tareas se reparten entre los proveedores de recursos o servicios(servidores) y los demandantes(clientes).  
 Un cliente realiza peticiones a un servidor y éste le da respuesta.  
-Esta idea también se puede aplicar a programas que se ejecutan sobre un mismo ordenador, aunque es más ventajoso en un sistema operativo multiusuario distribuido a través de una red.  
+Esta idea también se puede aplicar a programas que se ejecutan sobre un mismo ordenador, aunque tiene más utilidad en un sistema operativo multiusuario distribuido a través de una red.  
 
-![](http://grabilla.com/06203-8eb96b24-1f67-4b46-9eb6-9060f4125dc5.png)
+![](http://grabilla.com/06203-8eb96b24-1f67-4b46-9eb6-9060f4125dc5.png)  
+
+
+#CMS  
+
