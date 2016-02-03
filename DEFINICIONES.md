@@ -42,7 +42,7 @@ Podemos incluir CSS de tres modos:
 Las Siglas JS significan JavaScript. 
 Se trata de un lenguaje de programación que se utiliza principalmente para crear páginas web dinámicas, es decir, que incorpora efectos como texto que aparece y desaparece, animaciones, acciones que se activan al pulsar botones y ventanas con mensajes de aviso al usuario, etc...  
 
-El código JavaScript se encierra entre etiquetas <script> y se incluye en cualquier parte del documento. Aunque es correcto incluir cualquier bloque de código en cualquier zona de la página, se recomienda definir el código JavaScript dentro de la cabecera del documento (dentro de la etiqueta <head>).  
+El código JavaScript se encierra entre etiquetas ```<script>``` y se incluye en cualquier parte del documento. Aunque es correcto incluir cualquier bloque de código en cualquier zona de la página, se recomienda definir el código JavaScript dentro de la cabecera del documento (dentro de la etiqueta <head>).  
 
 Podemos incluir Javascript de las siguientes formas:  
 
