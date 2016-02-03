@@ -92,6 +92,17 @@ Otros editores de textos son: Atom, Vim, Brackets, Notepad++ .
 
 #Terminal, usos, tipos  
 
+Podemos definir como Terminal(o Consola) a todo dispositivo electrónico que forma parte del Hardware de un ordenador, y que tiene la funcionalidad básica de ingresar o mostrar los datos que se encuentran dentro de una computadora o en un determinado sistema de computación.
+Por tanto, su finalidad básica es la de transformar estos datos en información que pueda ser fácilmente percibida por los sentidos, tras la realización de un proceso.
 
-
+Tipos:  
+Una clasificación completa de todos los terminales posibles podría seguir un esquema similar al siguiente:  
+a)	terminales y dispositivos móviles e inalámbricos  
+b)	ordenadores personales y periféricos  
+c)	equipos de acceso a redes de comunicaciones  
+d)	equipamiento de telefonía, audio y radio  
+e)	equipamiento audiovisual y para televisión  
+f)	videoconsolas y terminales electrónicos para el ocio  
+g)	terminales de localización y navegación  
+h)	otro equipamiento electrónico de consumo  
 
