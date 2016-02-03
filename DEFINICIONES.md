@@ -24,8 +24,36 @@ Una vez creados los contenidos, se utiliza el lenguaje CSS para definir el aspec
 
 Podemos incluir CSS de tres modos: 
 - Incluir CSS en el mismo documento HTML  
+
 ![](http://grabilla.com/06203-4578f9f4-5beb-45a2-8efa-7a6bc4ffd1e3.png)
+
+
 - Incluir CSS en los elementos HTML   
+
 ![](http://grabilla.com/06203-31b737d0-0561-48b8-9155-163b0aa3e74e.png)
+
+
 - Definir CSS en un archivo externo    
-![](http://grabilla.com/06203-2acdfdf4-5c9b-4fd9-9eb5-1cad510b262a.png)
+
+![](http://grabilla.com/06203-2acdfdf4-5c9b-4fd9-9eb5-1cad510b262a.png)  
+
+##JS  
+
+Las Siglas JS significan JavaScript. 
+Se trata de un lenguaje de programación que se utiliza principalmente para crear páginas web dinámicas, es decir, que incorpora efectos como texto que aparece y desaparece, animaciones, acciones que se activan al pulsar botones y ventanas con mensajes de aviso al usuario, etc...  
+
+El código JavaScript se encierra entre etiquetas <script> y se incluye en cualquier parte del documento. Aunque es correcto incluir cualquier bloque de código en cualquier zona de la página, se recomienda definir el código JavaScript dentro de la cabecera del documento (dentro de la etiqueta <head>).  
+
+Podemos incluir Javascript de las siguientes formas:  
+
+- Incluirlo en el mismo documento HTML  
+
+![](http://grabilla.com/06203-7a480ed4-f3d2-46d0-8904-5a84b339b6b2.png) 
+
+- Definir JavaScript en un archivo externo  
+
+![](http://grabilla.com/06203-ea2398ab-3157-42cc-bf41-595f060d4b44.png)
+
+- Incluir JavaScript en los elementos HTML  
+
+![](http://grabilla.com/06203-30b2ae89-fb60-4bfb-b75f-ef185d937b07.png)
