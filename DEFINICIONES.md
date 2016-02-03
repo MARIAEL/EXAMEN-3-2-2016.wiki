@@ -70,3 +70,16 @@ Esta idea también se puede aplicar a programas que se ejecutan sobre un mismo o
 
 #CMS  
 
+Son las siglas que corresponden en inglés a **Content Management System**, es decir, un sistema de gestión de contenidos.  
+Se trata de un programa informático que permite crear una estructura básica para la creación y administración de contenidos Web.  
+
+Estos son algunos ejemplos de CMS  
+
+![](http://grabilla.com/06203-9a9cf1f6-857f-4ba2-b986-6701116d87c8.png)
+ 
+Estos programas están desarrollados para que cualquier usuario pueda administrar y gestionar contenidos de una web con facilidad y sin conocimientos de programación Web.  
+
+#SUBLIME TEXT  
+
+Sublime Text es un editor de textos y de código fuente siendo una de las características más interesantes su flexibilidad para realizar tareas comunes de una forma sencilla y rápida.  
+Permite realizar ediciones múltiples, auto-cerrado de etiquetas, combinaciones de teclado y otras muchas utilidades que lo hacen muy versátil y fácil de utilizar.
