@@ -106,3 +106,31 @@ f)	videoconsolas y terminales electrónicos para el ocio
 g)	terminales de localización y navegación  
 h)	otro equipamiento electrónico de consumo  
 
+
+#Github  
+
+GitHub es una plataforma de desarrollo colaborativo que permite alojar proyectos utilizando el sistema de control de versiones Git. Utiliza el framework Ruby on Rails por GitHub, Inc.  
+El código se almacena de forma pública, aunque también se puede hacer de forma privada, creando una cuenta de pago.  
+
+Es una herramienta muy útil para trabajo colaborativo entre programadores.  
+
+Github es por excelencia el sitio de moda para alojar nuestro repositorio de código. Es el elegido por grandes empresas como Facebook o Twitter para liberar sus proyectos OpenSource.  
+
+Otros sitio donde alojar nuestros repositorios son: Bitbucket, Enterprise.  
+
+#Para que sirven los formularios  
+
+Un formulario consta de un conjunto de campos de datos solicitados por una determinada aplicación que los almacenará para su procesamiento y posterior uso.  
+Cada campo debe contendrá un dato específico, por ejemplo "Nombre".  
+
+En Internet los formularios pueden ser llenados en línea, con validación de datos, y son muy útiles para registrar usuarios, realizar encuestas, acceder a sistemas restringidos, etc.  
+Se llaman formularios web, y generalmente se construyen mediante etiquetas HTML.  
+
+#Framework  
+
+La palabra inglesa "framework" (infraestructura, armazón, marco)1 define, en términos generales, un conjunto estandarizado de conceptos, prácticas y criterios para enfocar un tipo de problemática particular que sirve como referencia, para enfrentar y resolver nuevos problemas de índole similar.  
+
+En el desarrollo de software, un framework o infraestructura digital, es una estructura conceptual y tecnológica de soporte definido, normalmente con artefactos o módulos concretos de software, que puede servir de base para la organización y desarrollo de software. Típicamente, puede incluir soporte de programas, bibliotecas, y un lenguaje interpretado, entre otras herramientas, para así ayudar a desarrollar y unir los diferentes componentes de un proyecto.  
+
+Representa una arquitectura de software que modela las relaciones generales de las entidades del dominio, y provee una estructura y una especial metodología de trabajo, la cual extiende o utiliza las aplicaciones del dominio.2  
+
